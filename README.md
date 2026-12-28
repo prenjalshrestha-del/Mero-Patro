@@ -1,56 +1,105 @@
-# Welcome to your Expo app 👋
+# 🇳🇵 Mero Patro — Nepali Bikram Sambat Calendar
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Mero Patro is a Nepali calendar application built with React Native and Expo. It brings the Bikram Sambat calendar experience to mobile with festival information, Nepali dates, and a clean, modern interface.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- 📅 **Bikram Sambat Calendar** — Browse Nepali dates in a monthly calendar.
+- 🔄 **Month Navigation** — Move between months easily.
+- 🇳🇵 **Nepali Date Display** — View dates using Nepali digits.
+- 🌍 **English Date Display** — See the corresponding English date.
+- 🎉 **Festival Information** — Explore festival names and descriptions.
+- 🔴 **Festival Indicators** — Identify festival dates on the calendar.
+- ⏳ **Upcoming Festivals** — View upcoming celebrations and countdowns.
+- 🕒 **Nepal Time** — Display the current time in Nepal.
+- 💬 **Dynamic Greetings** — See greetings that change with the time of day.
+- 🎨 **Modern UI** — A design inspired by Nepali culture.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Built With
 
-2. Start the app
+- React Native
+- Expo
+- TypeScript
+- JavaScript
+- `@inicrea/bikram-sambat-core`
 
-   ```bash
-   npx expo start
-   ```
+## 📱 Getting Started
 
-In the output, you'll find options to open the app in a
+Follow these steps to run Mero Patro on your computer.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Prerequisites
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- Node.js
+- npm
+- Expo Go (for testing on a mobile device)
 
-## Get a fresh project
+### Installation
 
-When you're ready, run:
+1. Clone the repository:
 
 ```bash
-npm run reset-project
+git clone https://github.com/prenjalshrestha-del/Mero-Patro.git
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+2. Navigate into the project:
 
-### Other setup steps
+```bash
+cd Mero-Patro
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+3. Install dependencies:
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Start the Expo development server:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+5. Scan the QR code using Expo Go to test the application on your phone.
 
-Join our community of developers creating universal apps.
+## 📂 Project Structure
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```text
+Mero-Patro/
+├── assets/
+├── scripts/
+├── src/
+│   ├── app/
+│   │   └── index.tsx
+│   └── constants/
+│       ├── festivals.ts
+│       └── upcomingFestivals.ts
+├── app.json
+├── package.json
+└── README.md
+```
+
+## 🚧 Development Status
+
+Mero Patro is an actively developing project. New features, improvements, and refinements will be added as development continues.
+
+## 🎯 Future Goals
+
+- Panchang information
+- Festival and event reminders
+- More comprehensive festival coverage
+- Improved calendar customization
+- Android and iOS application releases
+
+## 👨‍💻 Developer
+
+**Pranjal Shrestha**
+
+GitHub: [@prenjalshrestha-del](https://github.com/prenjalshrestha-del)
+
+## 📄 License
+
+This project is distributed under the MIT License. See the `LICENSE` file for details.
+
+---
+
+**Made with ❤️ in Nepal 🇳🇵**
