@@ -73,10 +73,10 @@ export default function HomeScreen() {
     nepalHour < 12
       ? 'शुभ प्रभात! Good Morning 🌅'
       : nepalHour < 17
-      ? 'शुभ दिन! Good Afternoon ☀️'
-      : nepalHour < 20
-      ? 'शुभ साँझ! Good Evening 🌇'
-      : 'शुभ रात्री! Good Night 🌙';
+        ? 'शुभ दिन! Good Afternoon ☀️'
+        : nepalHour < 20
+          ? 'शुभ साँझ! Good Evening 🌇 Welcome to Mero Patro ❤️'
+          : 'शुभ रात्री! Good Night 🌙 Welcome to Mero Patro ❤️';
 
   // Calculate days remaining until a festival
   const getDaysRemaining = (dateAD: string) => {
@@ -230,10 +230,10 @@ export default function HomeScreen() {
               {calendar.monthName === 'Kartik'
                 ? 'कार्तिक'
                 : calendar.monthName === 'Mangsir'
-                ? 'मंसिर'
-                : calendar.monthName === 'Poush'
-                ? 'पुष'
-                : calendar.monthName}
+                  ? 'मंसिर'
+                  : calendar.monthName === 'Poush'
+                    ? 'पुष'
+                    : calendar.monthName}
               {' '}
               {toNepaliDigits(String(displayedMonth.year))}
             </Text>
@@ -313,8 +313,8 @@ export default function HomeScreen() {
                   festival?.category === 'national'
                     ? '#D4A044'
                     : festival?.category === 'religious'
-                    ? '#9F2042'
-                    : '#548B70';
+                      ? '#9F2042'
+                      : '#548B70';
 
                 return (
                   <TouchableOpacity
